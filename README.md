@@ -1,7 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Carl Michael B Dungon" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,60:1E1B4B,100:5B21B6&height=200&section=header&text=Carl%20Michael&fontSize=50&fontColor=FFFFFF&fontAlignY=42&desc=Information%20Technology%20Student%20%7C%20Aspiring%20Full-Stack%20Developer&descAlignY=64&descSize=15" />
-
+<img width="100%" alt="Carl Michael B. Dungon" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,60:1E1B4B,100:5B21B6&height=200&section=header&text=Carl%20Michael%20B.%20Dungon&fontSize=50&fontColor=FFFFFF&fontAlignY=42&desc=Information%20Technology%20Student%20%7C%20Aspiring%20Full-Stack%20Developer&descAlignY=64&descSize=15" />
 <img alt="STI College Sta. Maria" src="https://img.shields.io/badge/STI_College-Sta._Maria-1E1B4B?style=for-the-badge&labelColor=09090F" />
 <img alt="BS Information Technology" src="https://img.shields.io/badge/BS-Information_Technology-312E81?style=for-the-badge&labelColor=09090F" />
 <img alt="Focus: Full-Stack Development" src="https://img.shields.io/badge/Focus-Full--Stack_Development-5B21B6?style=for-the-badge&labelColor=09090F" />
